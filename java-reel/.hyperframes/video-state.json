@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "historyId": "8ba8b785-405d-4e46-b2d1-a8541b939792",
+  "currentRevision": "477d668d-d2d0-460a-bc1e-5f3b03d997ff",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "268ff46777938da818baa92a718571785e9acf2cef2d3ffbacbb93483dcba37a",
+      "content": "C:\\Users\\Sadbh\\.cache\\hyperframes\\history\\8ba8b785-405d-4e46-b2d1-a8541b939792\\blobs\\26\\268ff46777938da818baa92a718571785e9acf2cef2d3ffbacbb93483dcba37a"
+    },
+    "CLAUDE.md": {
+      "hash": "268ff46777938da818baa92a718571785e9acf2cef2d3ffbacbb93483dcba37a",
+      "content": "C:\\Users\\Sadbh\\.cache\\hyperframes\\history\\8ba8b785-405d-4e46-b2d1-a8541b939792\\blobs\\26\\268ff46777938da818baa92a718571785e9acf2cef2d3ffbacbb93483dcba37a"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\Sadbh\\.cache\\hyperframes\\history\\8ba8b785-405d-4e46-b2d1-a8541b939792\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "47ab9a19cff2c3f7db0f1154f81b7cd90b05ee198f71955edd5cf0f06a218fd3",
+      "content": "C:\\Users\\Sadbh\\.cache\\hyperframes\\history\\8ba8b785-405d-4e46-b2d1-a8541b939792\\blobs\\47\\47ab9a19cff2c3f7db0f1154f81b7cd90b05ee198f71955edd5cf0f06a218fd3"
+    },
+    "meta.json": {
+      "hash": "ace166b63ff6c02718efc5bb568ce7921ad77c729bb8bd646629ce19241cf5e4",
+      "content": "C:\\Users\\Sadbh\\.cache\\hyperframes\\history\\8ba8b785-405d-4e46-b2d1-a8541b939792\\blobs\\ac\\ace166b63ff6c02718efc5bb568ce7921ad77c729bb8bd646629ce19241cf5e4"
+    },
+    "narration.json": {
+      "hash": "26d5efede86d3b37c95ee160204b3f3ebbc0f971e895e76e8cbfbdead9fb1dac",
+      "content": "C:\\Users\\Sadbh\\.cache\\hyperframes\\history\\8ba8b785-405d-4e46-b2d1-a8541b939792\\blobs\\26\\26d5efede86d3b37c95ee160204b3f3ebbc0f971e895e76e8cbfbdead9fb1dac"
+    },
+    "narration.mp3": {
+      "hash": "9eb17c797238f259c5a7dab748c0480712447032ee8e02e71fb5a8a9f885ea78",
+      "content": "C:\\Users\\Sadbh\\.cache\\hyperframes\\history\\8ba8b785-405d-4e46-b2d1-a8541b939792\\blobs\\9e\\9eb17c797238f259c5a7dab748c0480712447032ee8e02e71fb5a8a9f885ea78"
+    },
+    "package.json": {
+      "hash": "1d1825b2869f15a8d408bd200ec21c7603a4b9502f4916bbf94faaa1a662c012",
+      "content": "C:\\Users\\Sadbh\\.cache\\hyperframes\\history\\8ba8b785-405d-4e46-b2d1-a8541b939792\\blobs\\1d\\1d1825b2869f15a8d408bd200ec21c7603a4b9502f4916bbf94faaa1a662c012"
+    }
+  },
+  "revisions": {
+    "303974da-a0fd-415a-ab55-8fd5b182eb79": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1794655375849,
+      "endedAt": 1794655375851,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Sadbh\\.cache\\hyperframes\\history\\8ba8b785-405d-4e46-b2d1-a8541b939792\\blobs\\f5\\f5166863d2474b8098e014028a9252b7206c8cb173688d37f5a54dc55f9efa8f",
+          "after": "C:\\Users\\Sadbh\\.cache\\hyperframes\\history\\8ba8b785-405d-4e46-b2d1-a8541b939792\\blobs\\6b\\6b259ff17f6bb5a20f9f9054bc7cfa25228b987088e16de7d2901291c28be5d8"
+        }
+      }
+    },
+    "477d668d-d2d0-460a-bc1e-5f3b03d997ff": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1794655419164,
+      "endedAt": 1794655419167,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Sadbh\\.cache\\hyperframes\\history\\8ba8b785-405d-4e46-b2d1-a8541b939792\\blobs\\6b\\6b259ff17f6bb5a20f9f9054bc7cfa25228b987088e16de7d2901291c28be5d8",
+          "after": "C:\\Users\\Sadbh\\.cache\\hyperframes\\history\\8ba8b785-405d-4e46-b2d1-a8541b939792\\blobs\\47\\47ab9a19cff2c3f7db0f1154f81b7cd90b05ee198f71955edd5cf0f06a218fd3"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "477d668d-d2d0-460a-bc1e-5f3b03d997ff",
+      "id": "a7dfa8cc-f8cc-4af0-bffe-bb3d4d061a32"
+    },
+    "revisions": {
+      "303974da-a0fd-415a-ab55-8fd5b182eb79": [
+        {
+          "id": "8db80eb3-89c7-4075-8bb4-844aa52fb3cd",
+          "scope": "project",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1794655384191,
+          "contentHash": "7384df3e318c60bc8d071d8cbb782167ada86c88870580745a6565d5228758f1",
+          "revision": "303974da-a0fd-415a-ab55-8fd5b182eb79",
+          "inputFingerprint": "b0af0c0dcaa32538d7fecf4fd5fb1969de959a826c6f29dbe5171799d9789467",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ca304980-ff99-4efe-821b-570f84e243a0"
+        }
+      ],
+      "477d668d-d2d0-460a-bc1e-5f3b03d997ff": [
+        {
+          "id": "a7dfa8cc-f8cc-4af0-bffe-bb3d4d061a32",
+          "scope": "project",
+          "report": "C:\\Users\\Sadbh\\OneDrive\\Desktop\\hotmealweb\\java-reel\\.hyperframes\\artifacts\\checks\\a7dfa8cc-f8cc-4af0-bffe-bb3d4d061a32.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1794655423798,
+          "contentHash": "79d7368874667fdf8e462198c95bd56d2bf70d7651b3b7a0ef5e250f34a8be16",
+          "revision": "477d668d-d2d0-460a-bc1e-5f3b03d997ff",
+          "inputFingerprint": "8a1cf3ac7122f656da63506df2f9a640d81dbd7c20440c37bd32cb6a063afddf",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "a8788a75-0913-4c15-9294-5ba6d2e8926f",
+        "scope": "project",
+        "report": "C:\\Users\\Sadbh\\OneDrive\\Desktop\\hotmealweb\\java-reel\\.hyperframes\\artifacts\\checks\\a8788a75-0913-4c15-9294-5ba6d2e8926f.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1794655279477,
+        "contentHash": "79332c143856df5487d6494efb877ce2a7996e8205941f8f962284ce029708a3",
+        "revision": null,
+        "inputFingerprint": "d77912a9de706dac05355f2aa40c40756003585e9f682749b73d75ec075e7027",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "ca304980-ff99-4efe-821b-570f84e243a0",
+      "completedAt": 1794655495729,
+      "output": "C:\\Users\\Sadbh\\OneDrive\\Desktop\\hotmealweb\\java-reel\\java-reel-output.mp4",
+      "status": "completed",
+      "revision": "477d668d-d2d0-460a-bc1e-5f3b03d997ff"
+    },
+    "retainedRevisions": [
+      "477d668d-d2d0-460a-bc1e-5f3b03d997ff"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

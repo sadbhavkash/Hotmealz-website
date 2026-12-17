@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #0a0f1d;
+        --surface: #131c31;
+        --accent: #f89820;
+        --accent-blue: #5382a1;
+        --ink: #ffffff;
+        --muted: #94a3b8;
+        --font-display: 'Inter', system-ui, -apple-system, sans-serif;
+        --font-mono: 'JetBrains Mono', monospace;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html, body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--ground);
+        font-family: var(--font-display);
+        color: var(--ink);
+      }
+      #root {
+        width: 1080px;
+        height: 1920px;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+      #bg-glow {
+        position: absolute;
+        width: 800px;
+        height: 800px;
+        background: radial-gradient(circle, rgba(248,152,32,0.15) 0%, rgba(83,130,161,0.05) 60%, transparent 100%);
+        border-radius: 50%;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 1;
+      }
+      .scene {
+        position: absolute;
+        width: 800px;
+        height: 1400px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        z-index: 2;
+        opacity: 0;
+      }
+      .badge {
+        background: rgba(248, 152, 32, 0.15);
+        border: 2px solid var(--accent);
+        color: var(--accent);
+        padding: 12px 32px;
+        border-radius: 50px;
+        font-size: 28px;
+        font-weight: 700;
+        margin-bottom: 30px;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+      h1 {
+        font-size: 72px;
+        font-weight: 800;
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+        margin-bottom: 24px;
+      }
+      h1 span {
+        color: var(--accent);
+      }
+      p {
+        font-size: 36px;
+        color: var(--muted);
+        line-height: 1.5;
+        max-width: 800px;
+      }
+      .code-box {
+        background: var(--surface);
+        border: 2px solid rgba(83, 130, 161, 0.3);
+        border-radius: 24px;
+        padding: 40px;
+        width: 100%;
+        margin-top: 40px;
+        text-align: left;
+        font-family: var(--font-mono);
+        font-size: 32px;
+        color: #e2e8f0;
+        box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+      }
+      .keyword { color: #f472b6; }
+      .type { color: #60a5fa; }
+      .variable { color: #34d399; }
+      .string { color: #ffb86c; }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="30"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="bg-glow"></div>
+
+      <!-- Audio Narration -->
+      <audio id="narrator" data-start="0" data-has-audio="true" src="narration.mp3" muted="false"></audio>
+
+      <!-- Scene 0: Intro (0 - 3s) -->
+      <div id="scene-0" class="scene clip" data-start="0" data-duration="3" data-layout-allow-safe-zone="true" style="opacity: 1;">
+        <div id="badge-0" class="badge">Java Masterclass</div>
+        <h1 id="title-0">5 Java Concepts<br><span>Every Beginner</span><br>Must Know</h1>
+      </div>
+
+      <!-- Scene 1: Variables (3 - 6s) -->
+      <div id="scene-1" class="scene clip" data-start="3" data-duration="3" data-layout-allow-safe-zone="true">
+        <div id="badge-1" class="badge">Concept #1</div>
+        <h1 id="title-1">Variables</h1>
+        <p id="text-1">Containers for storing data values in memory.</p>
+        <div id="code-1" class="code-box">
+          <span class="type">int</span> <span class="variable">score</span> = <span class="string">100</span>;
+        </div>
+      </div>
+
+      <!-- Scene 2: Data Types (6 - 11s) -->
+      <div id="scene-2" class="scene clip" data-start="6" data-duration="5" data-layout-allow-safe-zone="true">
+        <div id="badge-2" class="badge">Concept #2</div>
+        <h1 id="title-2">Data Types</h1>
+        <p id="text-2">Specify the type and size of values stored in variables.</p>
+        <div id="code-2" class="code-box">
+          <span class="type">String</span> <span class="variable">name</span> = <span class="string">"Java"</span>;<br>
+          <span class="type">boolean</span> <span class="variable">isFun</span> = <span class="string">true</span>;
+        </div>
+      </div>
+
+      <!-- Scene 3: Operators (11 - 15s) -->
+      <div id="scene-3" class="scene clip" data-start="11" data-duration="4" data-layout-allow-safe-zone="true">
+        <div id="badge-3" class="badge">Concept #3</div>
+        <h1 id="title-3">Operators</h1>
+        <p id="text-3">Symbols used to perform operations on variables and values.</p>
+        <div id="code-3" class="code-box">
+          <span class="type">int</span> <span class="variable">total</span> = <span class="variable">x</span> + <span class="string">10</span>;<br>
+          <span class="keyword">if</span> (<span class="variable">total</span> > <span class="string">50</span>) { ... }
+        </div>
+      </div>
+
+      <!-- Scene 4: Control Flow (15 - 20s) -->
+      <div id="scene-4" class="scene clip" data-start="15" data-duration="5" data-layout-allow-safe-zone="true">
+        <div id="badge-4" class="badge">Concept #4</div>
+        <h1 id="title-4">Control Flow</h1>
+        <p id="text-4">Directing the execution flow using conditionals and loops.</p>
+        <div id="code-4" class="code-box">
+          <span class="keyword">if</span> (<span class="variable">score</span> >= <span class="string">90</span>) {<br>
+          &nbsp;&nbsp;System.out.println(<span class="string">"A"</span>);<br>
+          }
+        </div>
+      </div>
+
+      <!-- Scene 5: Classes & Objects (20 - 24s) -->
+      <div id="scene-5" class="scene clip" data-start="20" data-duration="4" data-layout-allow-safe-zone="true">
+        <div id="badge-5" class="badge">Concept #5</div>
+        <h1 id="title-5">Classes & Objects</h1>
+        <p id="text-5">Blueprints for creating objects with state and behavior.</p>
+        <div id="code-5" class="code-box">
+          <span class="keyword">public class</span> <span class="type">Car</span> {<br>
+          &nbsp;&nbsp;<span class="type">String</span> <span class="variable">model</span>;<br>
+          }
+        </div>
+      </div>
+
+      <!-- Outro (24 - 30s) -->
+      <div id="scene-6" class="scene clip" data-start="24" data-duration="6" data-layout-allow-safe-zone="true">
+        <div id="badge-6" class="badge">You Got This!</div>
+        <h1 id="title-6">Master These,<br>and You're a <span>Java Pro</span></h1>
+        <p id="text-6" style="margin-top: 30px; font-weight: 700; color: var(--accent);">Follow for more coding tips</p>
+      </div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+
+      // Scene animations
+      const scenes = ["#scene-0", "#scene-1", "#scene-2", "#scene-3", "#scene-4", "#scene-5", "#scene-6"];
+      const startTimes = [0, 3, 6, 11, 15, 20, 24];
+      const durations = [3, 3, 5, 4, 5, 4, 6];
+
+      scenes.forEach((sel, i) => {
+        const start = startTimes[i];
+        const dur = durations[i];
+
+        // Ensure scene 0 is visible at start without a 0s opacity:0 tween that causes empty first frame
+        if (i === 0) {
+           tl.set(sel, { opacity: 1, scale: 1, y: 0 }, 0);
+        } else {
+           tl.fromTo(sel,
+            { opacity: 0, scale: 0.9, y: 30 },
+            { opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "power2.out" },
+            start
+          );
+        }
+
+        if (i < scenes.length - 1) {
+          tl.to(sel,
+            { opacity: 0, scale: 1.05, y: -20, duration: 0.3, ease: "power2.in" },
+            start + dur - 0.3
+          );
+        }
+      });
+
+      window.__timelines["main"] = tl;
+
+      // Keep things moving to avoid dead_stretch warnings
+      gsap.to("#bg-glow", {
+        scale: 1.1,
+        opacity: 0.25,
+        duration: 3,
+        repeat: 10,
+        yoyo: true,
+        ease: "sine.inOut"
+      });
+
+      gsap.to(".code-box", {
+        y: "-=10",
+        duration: 2,
+        repeat: 15,
+        yoyo: true,
+        ease: "sine.inOut"
+      });
+
+      tl.seek(0);
+    </script>
+  </body>
+</html>
